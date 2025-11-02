@@ -1,0 +1,42 @@
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: sans-serif;
+}
+#container {
+ display: flex;
+ height: 100vh;
+ width: 100vw;
+}
+#left-pane {
+ width: 20%;
+}
+#right-pane {
+ width: 80%;
+ margin-top: 100px;
+}
+#brand {
+    width: 100%;
+    text-align: center;
+}
+#links {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+li {
+    list-style: none;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
